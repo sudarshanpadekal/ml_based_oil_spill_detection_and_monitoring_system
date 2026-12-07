@@ -1,0 +1,10 @@
+*
+!.gitignore
+!main.py
+!requirements.txt
+!render.yaml
+!oil_model.pth
+!frontend/
+!frontend/**
+!models/
+!models/best.pt

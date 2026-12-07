@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SARVision | Oil Spill Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+    <div class="slideshow-container" id="slideshow-container">
+        <div class="slide active" style="background-image: url('/assets/earth_bg.png')"></div>
+        <div class="slide" style="background-image: url('/assets/ocean_1.png')"></div>
+        <div class="slide" style="background-image: url('/assets/ocean_2.png')"></div>
+    </div>
+
+    <div class="container landing-page">
+        <header class="page-heading">
+            <p class="eyebrow">Oil Spill Detector</p>
+            <h1>SAR<span class="highlight">Vision</span></h1>
+            <p class="subtle">Choose the analysis path you need to inspect oil spill activity from images or videos with a clean, modern interface.</p>
+        </header>
+
+        <main class="landing-grid">
+            <a class="feature-card" href="/picture.html">
+                <span class="feature-pill">Image Detection</span>
+                <h2>Detect oil spill in a picture</h2>
+                <p>Use the existing image-classification workflow to upload a satellite image and get an instant result.</p>
+            </a>
+
+            <a class="feature-card" href="/video.html">
+                <span class="feature-pill">Video Detection</span>
+                <h2>Detect oil spill in a video</h2>
+                <p>Upload a video clip and run the YOLO-based video detection flow for an annotated result.</p>
+            </a>
+
+            <a class="feature-card" href="/dashboard.html" style="grid-column: 1 / -1; border-color: rgba(56, 189, 248, 0.45);">
+                <span class="feature-pill" style="background: rgba(45, 212, 191, 0.1); color: #2dd4bf; border-color: rgba(45, 212, 191, 0.2);">Command Center</span>
+                <h2>View Global Analytics Dashboard</h2>
+                <p>Monitor live detections, historical charts, and download automated PDF incident reports.</p>
+            </a>
+        </main>
+    </div>
+</body>
+</html>
