@@ -3,6 +3,7 @@
 !main.py
 !requirements.txt
 !render.yaml
+!readme.md
 !oil_model.pth
 !frontend/
 !frontend/**
